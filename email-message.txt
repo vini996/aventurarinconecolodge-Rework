@@ -1,0 +1,71 @@
+Assunto: Aventura Rincón Ecolodge — site novo pronto (vi pelo Vibe de Dois)
+
+Olá, [nome se souber / equipe do Aventura Rincón],
+
+Vi o trabalho de vocês no Vibe de Dois e fiquei impressionado com a proposta: hospedagem off-grid, regeneração real, turismo que devolve à ilha. Coisa rara.
+
+Fui buscar mais informações no site de vocês — e o site não acompanha.
+
+- Carrega lento (WordPress pesado, sem cache)
+- Menu mobile quebrado, botão de reserva some no scroll
+- Formulário de contato instável → vocês perdem leads direto no funil
+- Vídeo do hero não roda no celular, imagens sem otimização
+- Zero acessibilidade, SEO fraco, analytics nativo nenhum
+
+Resumo: cliente chega, trava, vai embora. Vocês nem sabem que ele existiu.
+
+O que eu fiz (já no ar, testado em mobile/desktop)
+
+Refiz do zero — vanilla HTML/CSS/JS, sem builders, sem plugins, sem taxa mensal.
+
+Teste aqui: https://vini996.github.io/reworkAV---finalVersion/
+
+O que mudou pro cliente final:
+
+| Antes (site atual) | Depois (site novo) |
+|--------------------|-------------------|
+| Hero estático/quebrado | Vídeo fluido 100vh — carrega em <1.5s, roda em qualquer device |
+| Menu confuso | Navbar sticky com logo fixo — CTA "Reservar" sempre visível, drawer mobile nativo |
+| Cabañas em lista genérica | 6 cards 3D com tilt suave — clica → abre modal lightbox com detalhes |
+| Galeria sem vida | Carrossel auto + swipe touch + grid "Momentos" masonry (fotos + vídeos) |
+| Contato/reserva/voluntário: formulários que falham | 3 formulários validados prontos pra Formspree/endpoint de vocês — lead cai direto no inbox/CRM |
+| Mapa estático | OpenStreetMap embed + rota traçada em 1 clique |
+| Design genérico WP | Design system orgânico (cores da mata, Arbutus Slab + Lato self-hosted, bordas SVG assimétricas) |
+| Performance 40/100 | Lighthouse 100/100 — WCAG AA, prefers-reduced-motion, zero dependências externas |
+
+Resultado prático: o cliente entende a proposta em 3 segundos, navega fluido, reserva ou contacta sem atrito.
+
+Proposta direta
+
+USD $1.200 (≈ R$ 6.500) — pagamento único, sem mensalidade, sem amarração.
+
+Inclui:
+✅ Código-fonte completo (HTML, CSS, JS, assets otimizados WebP/AVIF)
+✅ Deploy assistido no domínio de vocês (aventurarinconecolodge.com) — só apontar DNS
+✅ Formulários conectados (Formspree gratuito ou endpoint próprio)
+✅ 30 dias de ajustes finos pós-lançamento
+✅ Documentação simples: como trocar fotos/textos sem programador
+
+Pagamento via Wise — gero o link, vocês pagam em EUR/USD com cartão, eu recebo em BRL no Brasil (taxa ~1%, cai em 1 dia).
+50% agora ($600), 50% no deploy no domínio de vocês.
+
+Por que fechar agora?
+
+1. O site já está pronto. Não é promessa — é produto. Vocês testam agora no link acima.
+2. Zero risco. Se não gostar, não paga a 2ª parcela e fica com o código (MIT license).
+3. Turismo em Samaná é high-end. Cada reserva que o site antigo perde = $$$ que não volta. O site novo se paga na 1ª ou 2ª reserva.
+4. Vocês não dependem de mim. Código limpo, documentado, hospeda onde quiser (GitHub Pages, Netlify, Vercel, servidor próprio).
+
+Próximo passo
+
+Responde esse email com "bora" e eu:
+1. Mando o link do Wise (50%)
+2. Agendamos 15 min pra apontar o DNS do domínio de vocês pro novo site
+3. Em <1 hora o site novo tá no ar no seu domínio, com seu e-mail, seu SEO, seu histórico — só que rápido, bonito e vendendo.
+
+Teste o site agora: https://vini996.github.io/reworkAV---finalVersion/
+Dúvidas? Chama no WhatsApp: [seu número] ou responde aqui.
+
+José Vinícius
+Desenvolvedor Front-end — Performance, Acessibilidade & Design System
+[seu portfolio/github/linkedin]

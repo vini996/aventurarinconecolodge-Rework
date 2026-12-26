@@ -25,7 +25,6 @@ app.use(helmet({ contentSecurityPolicy: false })); // o CSP padrão bloqueia scr
 
 // Entrega o site: só as pastas e arquivos públicos (nunca .env nem server.js)
 app.use('/assets', express.static('assets'));
-app.use('/fotos', express.static('fotos'));
 const publicos = ['index', 'nosotros', 'cabanas', 'galeria', 'voluntarios', 'contacto', 'reservas']
   .map((p) => p + '.html').concat('style.css', 'script.js', 'momentos-lista.js');
 app.get('/', (req, res) => res.sendFile('index.html', { root: '.' }));

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{nombre}} • Cabañas • Aventura Rincón Ecolodge</title>
+<meta name="description" content="{{descripcion}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aventura Rincón Ecolodge">
+<meta property="og:title" content="{{nombre}} • Cabañas • Aventura Rincón Ecolodge">
+<meta property="og:description" content="{{descripcion}}">
+<meta property="og:image" content="https://SEU-DOMINIO.com/assets/cabanas/{{slug}}/01.jpg">
+<meta property="og:url" content="https://SEU-DOMINIO.com/cabana-{{slug}}.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://SEU-DOMINIO.com/cabana-{{slug}}.html">
+<link rel="preload" href="assets/fonts/lato-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/arbutus-slab-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/logo/logo-32.png">
+<link rel="apple-touch-icon" href="assets/logo/logo-192.png">
+<link rel="stylesheet" href="style.css?v=15">
+</head>
+
+<body>
+
+<!-- Formas orgánicas decorativas -->
+<div class="organic-shape shape-1"></div>
+<div class="organic-shape shape-2"></div>
+<div class="organic-shape shape-3"></div>
+<div class="organic-shape shape-4"></div>
+
+<!-- Hero con banner fotográfico de la página Voluntarios -->
+<header class="hero-texto" id="hero">
+  <img src="assets/cabanas/hero-cabana.jpg" alt="Piscina natural del ecolodge" class="hero-banner">
+  <div class="hero-content reveal reveal-delay-1">
+    <h1>{{nombre}}</h1>
+    <p>{{tagline}}</p>
+  </div>
+</header>
+
+<!-- Navegación sticky -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo reveal reveal-delay-1" aria-label="Logo Aventura Rincón Ecolodge">
+      <img src="assets/logo/logo-192.png" alt="Logo Aventura Rincón Ecolodge">
+    </a>
+<ul class="nav-menu">
+  <li><a href="index.html">Inicio</a></li>
+  <li><a href="nosotros.html">Nosotros</a></li>
+  <li><a href="cabanas.html" aria-current="page">Cabañas</a></li>
+  <li><a href="galeria.html">Galería</a></li>
+  <li><a href="voluntarios.html">Voluntarios</a></li>
+  <li><a href="contacto.html">Contacto</a></li>
+  <li><a href="reservas.html" class="nav-cta-item">Reservar ahora <span>→</span></a></li>
+</ul>
+<div class="nav-overlay"></div>
+    <a href="reservas.html" class="nav-cta reveal reveal-delay-2">Reservar ahora</a>
+    <button class="nav-toggle" aria-label="Abrir menú"><span></span></button>
+  </div>
+</nav>
+
+
+<!-- Cabaña: generada por gerar-cabanas.cjs a partir de cabanas-data.json -->
+<section class="section section-areia" id="cabana">
+  <div class="tag">Cabaña</div>
+  <div class="cabana-specs">
+{{specs}}
+  </div>
+  <h2 class="section-title">Detalles</h2>
+  <div class="cabana-detalle">
+{{detalle}}
+  </div>
+  <div class="cabana-galeria">
+{{galeria}}
+  </div>
+  <div class="cabana-acciones">
+    <a href="https://wa.me/18097070434" data-whatsapp="Hola, quisiera consultar disponibilidad de la cabaña {{nombre}} en Aventura Rincón Ecolodge." target="_blank" rel="noopener" class="magnetic-btn">Reservar {{nombre}} <span>→</span></a>
+    <a href="cabanas.html" class="magnetic-btn magnetic-btn--claro">Ver todas las cabañas</a>
+  </div>
+  <nav class="cabana-nav" aria-label="Otras cabañas">
+    <a href="cabana-{{prev_slug}}.html">← {{prev_nombre}}</a>
+    <a href="cabana-{{next_slug}}.html">{{next_nombre}} →</a>
+  </nav>
+</section>
+
+<dialog class="momento-visor" id="visor">
+  <button class="cerrar" aria-label="Cerrar">✕</button>
+  <button class="visor-nav visor-prev" aria-label="Foto anterior">‹</button>
+  <img id="visor-img" alt="">
+  <button class="visor-nav visor-next" aria-label="Foto siguiente">›</button>
+</dialog>
+
+<!-- Pie de página -->
+<footer class="rodape">
+  <div class="rodape-grid">
+    <div>
+      <img src="assets/logo/logo-192.png" alt="Logo" class="logo-rodape">
+      <p>Refugio off-grid en la Península de Samaná, República Dominicana. Naturaleza, sostenibilidad y turismo consciente.</p>
+    </div>
+    <div>
+      <h4>Navegación</h4>
+      <p><a href="index.html">Inicio</a></p>
+      <p><a href="nosotros.html">Nosotros</a></p>
+      <p><a href="cabanas.html">Cabañas</a></p>
+      <p><a href="galeria.html">Galería</a></p>
+      <p><a href="voluntarios.html">Voluntarios</a></p>
+      <p><a href="contacto.html">Contacto</a></p>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <p><a href="mailto:hola@aventurarinconecolodge.com">hola@aventurarinconecolodge.com</a></p>
+      <p>+1 809-707-0434</p>
+      <p>Camino Real, La Sangría, Rincón Las Galeras 32000, Samana</p>
+    </div>
+    <div>
+      <h4>Síguenos</h4>
+      <p><a href="https://www.instagram.com/aventurarinconecolodge/" target="_blank" rel="noopener">Instagram</a></p>
+      <p>© 2026 Aventura Rincón Ecolodge • A.R.E.</p>
+      <p><a href="privacidad.html">Política de privacidad</a></p>
+    </div>
+  </div>
+  <div class="linha-rodape">Todos los derechos reservados.</div>
+</footer>
+
+<script src="script.js?v=6" defer></script>
+<script src="whatsapp.js" defer></script>
+<script>
+(function () {
+  var visor = document.getElementById('visor');
+  var img = document.getElementById('visor-img');
+  var fotos = Array.prototype.slice.call(document.querySelectorAll('.cabana-galeria img'));
+  var actual = 0;
+  function mostrar(i) {
+    actual = (i + fotos.length) % fotos.length;
+    img.src = fotos[actual].getAttribute('data-grande') || fotos[actual].src;
+    img.alt = fotos[actual].alt;
+  }
+  fotos.forEach(function (f, i) {
+    f.tabIndex = 0;
+    var abrir = function () { mostrar(i); visor.showModal(); };
+    f.addEventListener('click', abrir);
+    f.addEventListener('keydown', function (e) { if (e.key === 'Enter') abrir(); });
+  });
+  visor.addEventListener('click', function (e) {
+    if (e.target === visor) visor.close();
+  });
+  visor.querySelector('.cerrar').addEventListener('click', function () { visor.close(); });
+  visor.querySelector('.visor-prev').addEventListener('click', function () { mostrar(actual - 1); });
+  visor.querySelector('.visor-next').addEventListener('click', function () { mostrar(actual + 1); });
+  document.addEventListener('keydown', function (e) {
+    if (!visor.open) return;
+    if (e.key === 'ArrowLeft') mostrar(actual - 1);
+    if (e.key === 'ArrowRight') mostrar(actual + 1);
+  });
+})();
+</script>
+
+</body>
+</html>
