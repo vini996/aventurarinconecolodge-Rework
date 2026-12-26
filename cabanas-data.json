@@ -1,0 +1,372 @@
+[
+  {
+    "slug": "barrancoli",
+    "nombre": "Barrancolí",
+    "resumen": "Un refugio íntimo para parejas que desean escapar de la rutina.",
+    "home": true,
+    "specs": [
+      [
+        "puerta",
+        "1 habitación"
+      ],
+      [
+        "cama",
+        "1 cama doble"
+      ],
+      [
+        "personas",
+        "2 personas"
+      ],
+      [
+        "bano",
+        "Baño privado"
+      ]
+    ],
+    "detalle": [
+      "Barrancolí lleva el nombre de una de las aves nativas más difíciles de avistar en nuestro ecolodge. Un refugio íntimo para parejas que desean escapar de la rutina."
+    ],
+    "fotos": [
+      {
+        "f": "01.jpg",
+        "tipo": "ext"
+      },
+      {
+        "f": "02.jpg",
+        "tipo": "ext"
+      },
+      {
+        "f": "03.jpg",
+        "tipo": "int"
+      },
+      {
+        "f": "04.jpg",
+        "tipo": "int"
+      }
+    ]
+  },
+  {
+    "slug": "bobo",
+    "nombre": "Bobo",
+    "resumen": "Dos niveles junto al sendero tropical, con espacio para hasta 6 personas.",
+    "home": true,
+    "specs": [
+      [
+        "puerta",
+        "2 habitaciones"
+      ],
+      [
+        "cama",
+        "3 camas dobles"
+      ],
+      [
+        "personas",
+        "6 personas"
+      ],
+      [
+        "bano",
+        "Baño privado"
+      ]
+    ],
+    "detalle": [
+      "Bobo, ubicada en los alrededores de nuestro sendero tropical, será tu lugar ideal para descansar. Es una cabaña de dos niveles: arriba tiene una cama queen y abajo una litera doble queen. Además cuenta con una pequeña cocineta exterior."
+    ],
+    "fotos": [
+      {
+        "f": "01.jpg",
+        "tipo": "ext"
+      },
+      {
+        "f": "02.jpg",
+        "tipo": "ext"
+      },
+      {
+        "f": "03.jpg",
+        "tipo": "dormitorio"
+      },
+      {
+        "f": "04.jpg",
+        "tipo": "dormitorio"
+      }
+    ]
+  },
+  {
+    "slug": "ciguita",
+    "nombre": "Ciguita",
+    "resumen": "Acogedora y rodeada de su propio jardín, para hasta 4 personas.",
+    "home": true,
+    "specs": [
+      [
+        "puerta",
+        "1 habitación"
+      ],
+      [
+        "cama",
+        "2 camas dobles"
+      ],
+      [
+        "personas",
+        "4 personas"
+      ],
+      [
+        "bano",
+        "Baño privado"
+      ]
+    ],
+    "detalle": [
+      "Ciguita, rodeada de su propio jardín, ofrece un espacio acogedor e íntimo con vista a nuestro jardín interior."
+    ],
+    "fotos": [
+      {
+        "f": "01.jpg",
+        "tipo": "ext"
+      },
+      {
+        "f": "02.jpg",
+        "tipo": "ext"
+      },
+      {
+        "f": "03.jpg",
+        "tipo": "dormitorio"
+      }
+    ]
+  },
+  {
+    "slug": "colibri",
+    "nombre": "Colibri",
+    "resumen": "Baño de concepto abierto para descansar y conectar con la naturaleza.",
+    "home": true,
+    "specs": [
+      [
+        "puerta",
+        "1 habitación"
+      ],
+      [
+        "cama",
+        "1 cama doble y 1 individual"
+      ],
+      [
+        "personas",
+        "3 personas"
+      ],
+      [
+        "bano",
+        "Baño privado"
+      ]
+    ],
+    "detalle": [
+      "Colibri, el colibrí caribeño presente en todos los jardines de nuestro ecolodge, tiene capacidad para hasta 3 personas, alojadas en una cama individual y una doble, con baño privado de concepto abierto para que descanses y te conectes con la naturaleza."
+    ],
+    "fotos": [
+      {
+        "f": "01.jpg",
+        "tipo": "ext"
+      },
+      {
+        "f": "02.jpg",
+        "tipo": "ext"
+      },
+      {
+        "f": "03.jpg",
+        "tipo": "dormitorio"
+      },
+      {
+        "f": "04.jpg",
+        "tipo": "dormitorio"
+      }
+    ]
+  },
+  {
+    "slug": "cuyaya",
+    "nombre": "Cuyaya",
+    "resumen": "Un espacio acogedor con dos camas dobles y baño privado.",
+    "home": false,
+    "specs": [
+      [
+        "puerta",
+        "1 habitación"
+      ],
+      [
+        "cama",
+        "2 camas dobles"
+      ],
+      [
+        "personas",
+        "4 personas"
+      ],
+      [
+        "bano",
+        "1 baño"
+      ]
+    ],
+    "detalle": [
+      "Cuyaya, el ave siempre presente en todo el ecolodge, es un espacio acogedor con dos camas dobles y baño privado."
+    ],
+    "fotos": [
+      {
+        "f": "01.jpg",
+        "tipo": "ext"
+      },
+      {
+        "f": "02.jpg",
+        "tipo": "ext"
+      },
+      {
+        "f": "03.jpg",
+        "tipo": "dormitorio"
+      }
+    ]
+  },
+  {
+    "slug": "lechuza",
+    "nombre": "Lechuza",
+    "resumen": "Ideal para grupos: dos piscinas privadas y capacidad para 23 personas.",
+    "home": true,
+    "specs": [
+      [
+        "puerta",
+        "4 habitaciones"
+      ],
+      [
+        "cama",
+        "21 camas individuales y 1 doble"
+      ],
+      [
+        "personas",
+        "23 personas"
+      ],
+      [
+        "bano",
+        "2 baños privados y 2 baños abajo"
+      ]
+    ],
+    "detalle": [
+      "Lechuza, el búho de nuestro ecolodge, es perfecta para grupos que disfrutan de estar juntos en la paz y la tranquilidad de un espacio íntimo. Cuenta además con dos piscinas privadas para relajarse en un lugar especial.",
+      "Debajo del dormitorio colectivo del segundo piso hay una sala independiente que incluye una cocina de uso privado."
+    ],
+    "fotos": [
+      {
+        "f": "01.jpg",
+        "tipo": "ext"
+      },
+      {
+        "f": "02.jpg",
+        "tipo": "piscina"
+      },
+      {
+        "f": "03.jpg",
+        "tipo": "terraza"
+      },
+      {
+        "f": "04.jpg",
+        "tipo": "terraza"
+      },
+      {
+        "f": "05.jpg",
+        "tipo": "sala"
+      },
+      {
+        "f": "06.jpg",
+        "tipo": "cocina"
+      },
+      {
+        "f": "07.jpg",
+        "tipo": "dormitorio"
+      },
+      {
+        "f": "08.jpg",
+        "tipo": "dormitorio"
+      }
+    ]
+  },
+  {
+    "slug": "rolita",
+    "nombre": "Rolita",
+    "resumen": "Dos pisos para familias o grupos de hasta 27 personas.",
+    "home": true,
+    "specs": [
+      [
+        "puerta",
+        "2 pisos"
+      ],
+      [
+        "personas",
+        "27 personas"
+      ],
+      [
+        "bano",
+        "4 baños"
+      ]
+    ],
+    "detalle": [
+      "Rolita es nuestra cabaña para familias o grupos, ideal para vivir una aventura con tus seres queridos a otro nivel. Combina literas dobles e individuales en el piso superior con camas individuales en el piso inferior. El baño doble abierto es parte esencial de esta cómoda y divertida aventura y el toque final de cada día.",
+      "Primer piso: 2 camas dobles y 6 individuales. Segundo piso: 6 literas dobles y 6 literas individuales."
+    ],
+    "fotos": [
+      {
+        "f": "01.jpg",
+        "tipo": "ext"
+      },
+      {
+        "f": "02.jpg",
+        "tipo": "ext"
+      },
+      {
+        "f": "03.jpg",
+        "tipo": "terraza"
+      },
+      {
+        "f": "04.jpg",
+        "tipo": "terraza"
+      },
+      {
+        "f": "05.jpg",
+        "tipo": "dormitorio"
+      },
+      {
+        "f": "06.jpg",
+        "tipo": "dormitorio"
+      }
+    ]
+  },
+  {
+    "slug": "tortola",
+    "nombre": "Tortola",
+    "resumen": "Espacio familiar al final de un sendero, para disfrutar del campo.",
+    "home": false,
+    "specs": [
+      [
+        "puerta",
+        "1 habitación"
+      ],
+      [
+        "cama",
+        "2 camas dobles"
+      ],
+      [
+        "personas",
+        "4 personas"
+      ],
+      [
+        "bano",
+        "1 baño"
+      ]
+    ],
+    "detalle": [
+      "Tortola, un espacio familiar perfecto al final de un sendero sinuoso, para quienes disfrutan de la paz, la naturaleza y la vida cotidiana del campo."
+    ],
+    "fotos": [
+      {
+        "f": "01.jpg",
+        "tipo": "ext"
+      },
+      {
+        "f": "02.jpg",
+        "tipo": "ext"
+      },
+      {
+        "f": "03.jpg",
+        "tipo": "dormitorio"
+      }
+    ]
+  }
+]

@@ -200,7 +200,7 @@
     document.body.style.overflow = '';
   }
 
-  document.querySelectorAll('.cabin-card, .tilt-card, .galeria-item').forEach(function (el) {
+  document.querySelectorAll('.tilt-card, .galeria-item').forEach(function (el) {
     el.addEventListener('click', function () {
       var img = el.querySelector('img');
       var h = el.querySelector('h3, h4') || el.querySelector('.slide-legenda h3');
