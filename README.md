@@ -1,4 +1,4 @@
-Site do ecolodge off-grid na Península de Samaná, República Dominicana. O conteúdo é em espanhol.
+### Site do ecolodge off-grid na Península de Samaná, República Dominicana. O conteúdo é em espanhol.
 
 ## Páginas
 
